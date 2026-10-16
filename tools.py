@@ -16,7 +16,6 @@ def query_sqlite(db_path: str, query: str) -> str:
     except Exception as e:
         return f"Database query error: {str(e)}. Check table schema or SQL syntax."
 
-# ----------------- DB TOOLS -----------------
 
 @tool
 def InstitutionsDBTool(sql_query: str) -> str:
@@ -41,8 +40,6 @@ def RestaurantsDBTool(sql_query: str) -> str:
     Table name: restaurants.
     Input must be a valid SQL query (e.g., SELECT * FROM restaurants WHERE location LIKE '%Chittagong%')."""
     return query_sqlite("restaurants.db", sql_query)
-
-# ----------------- WEB SEARCH TOOL -----------------
 
 search_engine = DuckDuckGoSearchRun()
 
