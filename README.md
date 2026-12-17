@@ -30,3 +30,6 @@ An intelligent AI Agent built with **LangChain** and **Google Gemini** that rout
 ### 1. Install Dependencies
 ```bash
 pip install langchain langchain-classic langchain-google-genai ddgs pandas datasets tabulate python-dotenv
+## Run in Colab
+
+[Open the notebook](https://colab.research.google.com/github/theghostrider67/bangladesh-multi-tool-agent/blob/main/project.ipynb) in a fresh runtime and run the cells in order. Enter your own Google API key at the masked prompt. API usage may incur charges. Clear outputs before sharing.
